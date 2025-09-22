@@ -29,6 +29,8 @@ Permite adicionar os participantes, realizar o sorteio de forma automática e ex
 ## 🛠 Como Executar o Projeto
 
 1. Clone este repositório:
+
    ```bash
-   git clone https://github.com/seu-usuario/amigo-secreto.git
+   git clone https://github.com/jvitords/amigo_secreto_oracle.git
+
    ```
